@@ -1,6 +1,6 @@
-# DeepSeek-V2-Lite Expert Offloading
+# DeepSeek-V2-Lite Expert Offloading 显存占用降低83%，速度提升77%.
 
-RTX 4080 16 GB 上的 DeepSeek-V2-Lite MoE 推理优化。从 2.6 tok/s 到 4.6 tok/s 的完整路径。
+RTX 4080 16 GB 上的 DeepSeek-V2-Lite MoE 推理优化。从显存占用15.8GB到2.7GB， 2.6 tok/s 到 4.6 tok/s，的完整路径。
 
 ## 核心文件
 
